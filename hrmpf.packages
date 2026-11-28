@@ -388,7 +388,6 @@ hashcat
 haveged
 john
 keyutils
-kismet
 masscan
 minisign
 nmap
